@@ -38,6 +38,9 @@ Since our time is limited and we can't cover everything, **please feel free to s
 **Beyond Hard Masks: Progressive Token Evolution for Diffusion Language Models**  
 2026-1-16, [Paper](https://arxiv.org/abs/2601.07351), [Code](https://github.com/aim-uofa/EvoTokenDLM)
 
+**Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training**  
+2026-12-22, [Paper](https://arxiv.org/abs/2612.37545), [Code](https://github.com/Rhine-AI-Lab/basil)
+
 
 
 ## Multimodal Model
@@ -113,6 +116,12 @@ Since our time is limited and we can't cover everything, **please feel free to s
 **Efficient Self-Evaluation for Diffusion Language Models via Sequence Regeneration**  
 2026-3-3, [Paper](https://arxiv.org/abs/2603.02760)
 
+**Fixed-Point Masked Generative Modeling**  
+2026-5-29, [Paper](https://arxiv.org/abs/2605.31215), [Code](https://github.com/andreamiele/fp-mgm)
+
+**Temporal Self-Distillation: Faster Inference in Discrete Diffusion Language Models**  
+2026-9-14, [Paper](https://arxiv.org/abs/2609.15177)
+
 
 ## Reinforcement Learning
 **d1: Scaling Reasoning in Diffusion Large Language Models via Reinforcement Learning**  
@@ -163,4 +172,7 @@ Since our time is limited and we can't cover everything, **please feel free to s
 
 **Thinking Inside the Mask: In-Place Prompting in Diffusion LLMs**  
 2025-8-14, [Paper](https://arxiv.org/pdf/2508.10736)  
+
+**Spherical Brownian Diffusion for Language Modeling**  
+2026-10-26, [Paper](https://arxiv.org/abs/2610.35101)
 
